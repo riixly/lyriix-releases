@@ -1,10 +1,10 @@
 {
-  "version": "0.2.20",
-  "versionCode": 23,
-  "url": "https://github.com/riixly/lyriix-releases/releases/download/v1.9.18/Lyriix-Android-0.2.20.apk",
-  "size": 2785630,
-  "sha256": "fc149c7af3ddefa57da91b0f1c640dd20c3033b37567b8aae00f87b5032b74d3",
+  "version": "0.2.21",
+  "versionCode": 24,
+  "url": "https://github.com/riixly/lyriix-releases/releases/download/v1.9.22/Lyriix-Android-0.2.21.apk",
+  "size": 2785738,
+  "sha256": "86ca6b88cd8c7d2d79e9a807e1cfd8f296f7b16ff02c069864a8b818b0d18610",
   "certificateSha256": "10be700d7319d1857be75080e0734a937ac4a350ffc19d22e4762540d3fd7574",
   "minimumWindowsVersion": "0.11.21",
-  "notes": "# Lyriix Android 0.2.20\n\n- Voice controls open in front of the player and start listening. The assistant no longer stays on \u201cStarting microphone\u2026\u201d.\n- The back gesture returns to the previous screen. A playlist returns to Playlists, and lyrics return to the screen that opened them.\n- Back leaves the app from the first screen. It no longer jumps to Home.\n- Previous restarts the current song after three seconds. Before that, it goes to the previous song.\n- Singles follow the single flag from the PC. Home lists the whole library, and playlists that share a name stay separate.\n- The song title has the now-playing row to itself. Lyrics and Up Next are on the row below.\n- Settings has an equalizer. A sync copies the PC equalizer, including its preset. Match PC puts those settings back.\n"
+  "notes": "# Lyriix Android 0.2.21\n\n- Lyrics keep the screen on, including portrait, landscape, and artwork with lyrics. Leaving lyrics lets the screen sleep again.\n"
 }
